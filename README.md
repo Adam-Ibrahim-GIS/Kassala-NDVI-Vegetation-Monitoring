@@ -75,7 +75,7 @@ pip install -r requirements.txt
 
 Authenticate and initialize Earth Engine when prompted. The notebooks refer to the original Earth Engine project and private asset:
 
-`projects/ee-adamhassanfu89/assets/Kassala_State`
+`projects/YOUR_PROJECT_NAME/assets/Kassala_StudyArea`
 
 Users must replace these values with their own authorized Earth Engine project and boundary asset if they do not have access. The boundary asset and source imagery are not included in this repository.
 
