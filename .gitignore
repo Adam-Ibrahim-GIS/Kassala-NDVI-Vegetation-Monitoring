@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Credentials and secrets
+.env
+credentials.json
+service-account.json
+*.pem
+*.key
+
+# Large geospatial data (add back only selected, permitted deliverables)
+*.tif
+*.tiff
+*.img
+*.gpkg
+*.shp
+*.dbf
+*.shx
+*.prj
+*.cpg
+
+# Temporary and OS files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
